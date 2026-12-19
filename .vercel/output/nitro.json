@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19T12:40:18.228Z",
+  "date": "2026-12-19T12:51:12.383Z",
   "preset": "vercel",
   "framework": {
     "name": "nitro",
@@ -19,7 +19,7 @@
       "skewProtection": false,
       "cronHandlerRoute": "/_vercel/cron",
       "functions": {
-        "runtime": "nodejs20.x"
+        "runtime": "nodejs22.x"
       }
     }
   }

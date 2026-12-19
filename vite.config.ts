@@ -9,7 +9,15 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   // Enable nitro deploy plugin at the top level and target Vercel.
   // This should generate Vercel-compatible server artifacts during build.
-  nitro: { preset: "vercel" },
+  nitro: {
+    preset: "vercel",
+    // Vercel discontinued nodejs20.x — pin a supported runtime for deploy.
+    vercel: {
+      functions: {
+        runtime: "nodejs22.x",
+      },
+    },
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
